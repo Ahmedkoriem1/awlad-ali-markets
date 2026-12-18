@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسواق أولاد علي | Awlad Ali Markets</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0d47a1" />
+<link rel="icon" type="image/png" href="icon.png" />
+<link rel="apple-touch-icon" href="icon.png" /> 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-badge">🛒</span>
+        <div>
+          <h1 data-i18n="storeName">أسواق أولاد علي</h1>
+          <small data-i18n="storeTagline">كل احتياجات بيتك في مكان واحد</small>
+        </div>
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="ابحث عن منتج (حليب، تونة، سناكس...)" data-i18n-placeholder="searchPlaceholder" />
+      </div>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="btn-lang" aria-label="Switch Language">EN</button>
+        <button id="cartOpenBtn" class="btn-cart">
+          <span>🛍️</span>
+          <span data-i18n="cartBtn">السلة</span>
+          <span id="cartCount" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Storefront) -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-pill" data-i18n="heroBadge">إدارة أ/ علي محمود • خدمة توصيل سريعة</span>
+      <h2 data-i18n="heroTitle">أهلاً بكم في أسواق أولاد علي</h2>
+      <p data-i18n="heroDesc">تشكيلة متكاملة من الألبان والجبن، البقالة، المعلبات، السناكس، والمشروبات المحلية والمستوردة بأفضل جودة وأسرع خدمة.</p>
+      <div class="hero-buttons">
+        <a href="#categoriesSection" class="btn-primary" data-i18n="browseBtn">تصفح الأقسام والمنتجات</a>
+        <a href="#ownerSection" class="btn-outline" data-i18n="contactOwnerBtn">تواصل مع الإدارة</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <section class="features container">
+    <div class="feature-card">
+      <div class="feature-icon">🚚</div>
+      <div>
+        <h3 data-i18n="feat1Title">توصيل سريع لباب البيت</h3>
+        <p data-i18n="feat1Desc">اطلب أونلاين عبر واتساب ويصلك طلبك في أسرع وقت.</p>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🧀</div>
+      <div>
+        <h3 data-i18n="feat2Title">منتجات طازجة يومياً</h3>
+        <p data-i18n="feat2Desc">ألبان وجبن ولانشون وبيض طازج بأعلى معايير الجودة.</p>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🏷️</div>
+      <div>
+        <h3 data-i18n="feat3Title">تنوع محلي ومستورد</h3>
+        <p data-i18n="feat3Desc">كل ما تحتاجه من السلع الأساسية والسناكس والمشروبات.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Cards Section -->
+  <section id="categoriesSection" class="section container">
+    <div class="section-header">
+      <h2 data-i18n="categoriesTitle">أقسام السوبر ماركت</h2>
+      <p data-i18n="categoriesSub">اضغط على أي كارت لعرض منتجات القسم</p>
+    </div>
+    <div id="categoriesGrid" class="categories-grid"></div>
+  </section>
+
+  <!-- Products Cards Section -->
+  <section id="productsSection" class="section container">
+    <div class="section-header products-header">
+      <div>
+        <h2 id="activeCategoryTitle" data-i18n="allProductsTitle">جميع المنتجات</h2>
+        <p data-i18n="productsSub">أضف احتياجاتك للسلة وأرسل الطلب مباشرة عبر واتساب</p>
+      </div>
+      <button id="resetFilterBtn" class="btn-reset" data-i18n="showAllBtn">عرض كل الأقسام</button>
+    </div>
+    <div id="productsGrid" class="products-grid"></div>
+  </section>
+
+  <!-- Management & Team Cards Section -->
+  <section id="ownerSection" class="section container">
+    <div class="section-header">
+      <h2 data-i18n="managementTitle">إدارة الأسواق والتواصل المباشر</h2>
+      <p data-i18n="managementSub">يسعدنا استقبال طلباتكم واستفساراتكم على مدار اليوم</p>
+    </div>
+
+    <div class="team-grid">
+      <!-- CEO / Owner Card -->
+      <div class="owner-card">
+        <img src="images/w15.jpeg" alt="أ/ علي محمود" class="owner-photo" />
+        <div class="owner-info">
+          <span class="owner-role" data-i18n="ownerRole">المؤسس والمدير العام (Founder & CEO)</span>
+          <h3 data-i18n="ownerName">أ/ علي محمود</h3>
+          <p data-i18n="ownerBio">إدارة أسواق أولاد علي — توفير أفضل السلع الغذائية والمنتجات اليومية بأعلى جودة.</p>
+          <div class="contact-links">
+            <a href="tel:01095201049" class="btn-call" dir="ltr">📞 01095201049</a>
+            <a href="https://wa.me/201095201049" target="_blank" class="btn-wa">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Branch Manager / Partner Card -->
+      <div class="owner-card">
+        <img src="images/w16.jpeg" alt="أ/ فتحي" class="owner-photo" />
+        <div class="owner-info">
+          <span class="owner-role" data-i18n="fathyRole">إدارة المبيعات والطلبات (Operations & Orders)</span>
+          <h3 data-i18n="fathyName">أ/ فتحي</h3>
+          <p data-i18n="fathyBio">متابعة طلبات العملاء وتجهيز الأوردرات والتوصيل السريع لجميع المناطق.</p>
+          <div class="contact-links">
+            <a href="tel:01068941825" class="btn-call" dir="ltr">📞 01068941825</a>
+            <a href="https://wa.me/201068941825" target="_blank" class="btn-wa">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & VIP Developer Card -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Developer VIP Card -->
+      <div class="dev-showcase-card">
+        <div class="dev-profile">
+         <img src="images/w17.jpeg" alt="Ahmed koriem" class="dev-avatar" />
+          <div class="dev-details">
+            <span class="dev-badge" data-i18n="devLabel">تصميم وتطوير المنصة • Web & App Developer</span>
+            <h3>Ahmed koriem</h3>
+            <span class="dev-title">VR/AI Engineering</span>
+            <p data-i18n="devTagline">تطوير المواقع والتطبيقات التجارية الاحترافية — اطلب موقعك الخاص الآن</p>
+          </div>
+        </div>
+
+        <div class="dev-actions">
+          <a href="tel:01066335696" class="dev-btn dev-btn-call" dir="ltr">📞 01066335696</a>
+          <a href="https://wa.me/201066335696" target="_blank" class="dev-btn dev-btn-wa">💬 WhatsApp</a>
+          <a href="mailto:koriemmedo@gmail.com" class="dev-btn dev-btn-mail" dir="ltr">✉️ koriemmedo@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Store Copyright Strip -->
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <h4 data-i18n="storeName">أسواق أولاد علي</h4>
+          <p data-i18n="footerDesc">إدارة أ/ علي محمود — خدمة متميزة وتوصيل سريع لجميع الطلبات.</p>
+        </div>
+        <p class="footer-phones" dir="ltr">01095201049 | 01068941825</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3 data-i18n="cartTitle">سلة المشتريات</h3>
+      <button id="cartCloseBtn" class="btn-close">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <form id="checkoutForm" class="checkout-form">
+      <h4 data-i18n="checkoutTitle">بيانات التوصيل</h4>
+      <input type="text" id="custName" required placeholder="الاسم بالكامل" data-i18n-placeholder="namePlaceholder" />
+      <input type="tel" id="custPhone" required placeholder="رقم الموبايل" data-i18n-placeholder="phonePlaceholder" />
+      <input type="text" id="custAddress" required placeholder="العنوان بالتفصيل" data-i18n-placeholder="addressPlaceholder" />
+      <select id="waTarget">
+        <option value="201095201049">إرسال إلى واتساب أ/ علي: 01095201049</option>
+        <option value="201068941825">إرسال إلى واتساب أ/ فتحي: 01068941825</option>
+      </select>
+      <button type="submit" class="btn-submit-order" data-i18n="sendOrderBtn">إرسال الطلب عبر واتساب 🚀</button>
+    </form>
+  </aside>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+</body>
+</html>
